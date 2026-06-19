@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Vidhan Jain 👋
 
-<!--
-**Vidhan-J28/Vidhan-J28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science @ BITS Pilani, Hyderabad Campus
 
-Here are some ideas to get you started:
+Interested in Machine Learning, Computer Vision, and Deep Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔗 Find me on
+
+- 💼 [LinkedIn](https://linkedin.com/in/VidhanJain)
+- 📊 [Kaggle](https://kaggle.com/Vidhan_KL06)
+- ⚡ [Codeforces](https://codeforces.com/profile/VidhanJain06)
+- 📧 vidhanpihujain2806@gmail.com
+
+## 🛠️ Skills
+
+Python · C++ · PyTorch · TensorFlow · OpenCV · scikit-learn · Git · SQL
+
+## 📌 Currently
+
+- Completing Computer Vision Bootcamp (PyTorch + TensorFlow)
+- Research Intern @ GenQuery — LLM Benchmarking
